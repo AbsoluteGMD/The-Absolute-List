@@ -1,0 +1,31 @@
+{
+    "id": 79546293,
+    "name": "Vociferous",
+    "author": "Renn241",
+    "creators": ["skzyl", "Renn241"],
+    "verifier": "skzyl",
+    "verification": "https://youtu.be/x2IOlVDl60Y",
+    "percentToQualify": "50",
+    "password": "Free to Copy",
+    "records": [
+        {
+            "user": "Epsilonic70",
+            "link": "https://youtu.be/xZSJ3LvQToY",
+            "percent": 100,
+            "hz": 360
+        },
+        {   
+            "user": "Xtremepoo",
+            "link": "https://youtu.be/eEGQdw874ws?si=Gli7JoCJCICCoEoJ",
+            "percent": 100,
+            "hz": 240
+        },
+        {   
+            "user": "foin",
+            "link": "https://www.youtube.com/watch?v=Rs_kavGKeHI",
+            "percent": 63,
+            "hz": 144
+        }
+        
+    ]
+}

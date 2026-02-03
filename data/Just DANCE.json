@@ -1,0 +1,36 @@
+{
+    "id": 60257058,
+    "name": "Just DANCE",
+    "author": "Texic",
+    "creators": ["blazer2","Krisz","Fletzer","TheGalaxyCat","Vex01","Mezzo","Texic","ViralDL","ZWK","Chona026"],
+    "verifier": "Kapinapi",
+    "verification": "https://youtu.be/FZBB1QgDE-Y",
+    "percentToQualify": "50",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "Epsilonic70",
+            "link": "https://youtu.be/AUyG2uztIDs?si=FWg6zTW3grQN0Z7v",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "fBloop",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "Xtremepoo",
+            "link": "https://youtu.be/a36e85kAU04?si=qrFeYn6bzCC_qwnH",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "foin",
+            "link": "https://www.youtube.com/watch?v=F8DlNy_tjTM",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

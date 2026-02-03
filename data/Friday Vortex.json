@@ -1,0 +1,18 @@
+{
+    "id": 69871779,
+    "name": "Friday Vortex",
+    "author": "Cersia",
+    "creators": ["GrenadeofTacos", "Cersia", "declan"],
+    "verifier": "Cersia",
+    "verification": "https://youtu.be/AvMvICz-gJo",
+    "percentToQualify": "50",
+    "password": "password",
+    "records": [
+        {
+            "user": "fBloop",
+            "link": "https://www.youtube.com/watch?v=e-YElxsiKpQ",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

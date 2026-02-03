@@ -1,0 +1,60 @@
+{
+    "id": 10565740,
+    "name": "Bloodbath",
+    "author": "Riot",
+    "creators": ["Michigun, Riot, Asonicmen, weoweoteo, Evasium, Etzer, Giron, Crack, Havok, Vermillion, GgB0y"],
+    "verifier": "Riot",
+    "verification": "https://www.youtube.com/watch?v=twTw4fjT0ik",
+    "percentToQualify": "50",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "Epsilonic70",
+            "link": "https://www.youtube.com/watch?v=loE7aZ-TWws",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "foin",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 100,
+            "hz": 60
+        },
+        {
+            "user": "Zapi4",
+            "link": "https://youtu.be/vkMDt1mpsUc?si=qGn6zac2Uhw71eb0",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Xtremepoo",
+            "link": "https://youtu.be/HQO1eZ4GSUM?si=bqFY9WHsx_N3YwW7",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Seadawg",
+            "link": "https://www.youtube.com/watch?v=Ja7v5aFvZA0",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "dubo",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 97,
+            "hz": 240
+        },
+        {
+            "user": "stacer",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 60,
+            "hz": 240
+        },
+        {
+            "user": "selasi",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 58,
+            "hz": 60
+        }
+    ]
+}

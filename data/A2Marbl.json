@@ -1,0 +1,24 @@
+{
+    "id": 59141478,
+    "name": "A2Marbl",
+    "author": "Golden",
+    "creators": ["Helpegasus", "Marwec", "LIEB", "Pennutoh", "Franx6", "Burrito", "JaoDay", "Temp", "Nico99", "Mezzo", "Masu", "Ryder", "Golden", "Zafkiel", "Makaron", "Epsilonic", "voltex", "Lipz", "Sminx", "Pokechatt", "Eggnog"],
+    "verifier": "Kapinapi",
+    "verification": "https://youtu.be/VVIwks1J9Z4",
+    "percentToQualify": "50",
+    "password": "Free to Copy",
+    "records": [
+        {
+            "user": "Epsilonic70",
+            "link": "https://www.youtube.com/watch?v=C5q3tHY29og&t=27s",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "foin",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 100,
+            "hz": 60
+        }
+    ]
+}

@@ -1,0 +1,36 @@
+{
+    "id": 74028410,
+    "name": "EXPLICIT",
+    "author": "waturn",
+    "creators": ["Renn241"],
+    "verifier": "waturn",
+    "verification": "https://youtu.be/azsF8MTeFh0?si=8B_KnBcX5473HgTH",
+    "percentToQualify": "50",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "foin",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 100,
+            "hz": 144
+        },
+        {
+            "user": "Epsilonic70",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "Xtremepoo",
+            "link": "https://youtu.be/CrLB5gc0vgY?si=aEB3rJ0wb_1m_kMG",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "dofar",
+            "link": "https://youtu.be/PD-qk5AD0zo?si=mL3ZfHj9fO23j-V4",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

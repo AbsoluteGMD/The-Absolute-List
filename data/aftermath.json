@@ -1,0 +1,42 @@
+{
+    "id": 25610878,
+    "name": "aftermath",
+    "author": "Exenity",
+    "creators": ["Hinds", "Exenity", "Squizz", "Findexi", "Waze", "knobbelboy", "Vultra", "Rhythmic", "Bassiegames"],
+    "verifier": "[SPACE] DaMeister",
+    "verification": "https://youtu.be/iLCcJyh5c5k",
+    "percentToQualify": "50",
+    "password": "123985",
+    "records": [
+        {
+            "user": "foin",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Epsilonic70",
+            "link": "https://www.youtube.com/watch?v=toqVYbXObJY",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Xtremepoo",
+            "link": "https://youtu.be/uo60viCZEnI?si=oXjOJbjrN9DsKwCJ",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Zapi4",
+            "link": "https://www.youtube.com/watch?v=wtfSfkQ8bjU",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Seadawg",
+            "link": "https://www.youtube.com/watch?v=ZL93vwAyHJU",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

@@ -1,0 +1,30 @@
+{
+    "id": 34057654,
+    "name": "Black Blizzard",
+    "author": "KrmaL",
+    "creators": ["KrmaL"],
+    "verifier": "KrmaL",
+    "verification": "https://youtu.be/lsT5TjQ1Ubc",
+    "percentToQualify": "50",
+    "password": "000006",
+    "records": [
+        {
+            "user": "dofar",
+            "link": "https://www.youtube.com/watch?v=W_Uw-iq210E",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Epsilonic70",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "Seadawg",
+            "link": "https://www.youtube.com/watch?v=oPtUYb48bU0",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "id": 84325817,
+    "name": "TROLLMACHINE",
+    "author": "TROLLM4CHINE",
+    "creators": ["LATEO","Tsuzuito","Luvery","TROLLM4CHINE","Vitchrose","Ishigiru","RT","Lagnugg"],
+    "verifier": "> x <",
+    "verification": "https://youtu.be/VSw1c3L8szo",
+    "percentToQualify": "50",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "Epsilonic70",
+            "link": "https://youtu.be/BO6gxc2Xc4Y?si=yev5Su8aNoRn6We9",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "Xtremepoo",
+            "link": "https://youtu.be/ImAVhs0uiXg?si=B6dkl5xh_Wx1uw7R",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

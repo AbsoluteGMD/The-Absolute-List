@@ -1,0 +1,24 @@
+{
+    "id": 44706787,
+    "name": "ATMarbl",
+    "author": "Pennutoh",
+    "creators": ["Pennutoh", "Zanna83", "YakobNugget", "noice", "Enlex", "Corkscrew", "Nico99", "KINGTONY", "Metalface221", "Nemphis", "Poccottini", "Jihn", "Psynapse", "Osiris GD", "Eggnog", "Altin"],
+    "verifier": "Golden",
+    "verification": "https://youtu.be/PanlasFe7ow",
+    "percentToQualify": "50",
+    "password": "210317",
+    "records": [
+        {
+            "user": "Epsilonic70",
+            "link": "https://www.youtube.com/watch?v=5k9UI8topcU&t=11s",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "foin",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

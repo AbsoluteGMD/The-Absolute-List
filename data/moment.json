@@ -1,0 +1,54 @@
+{
+    "id": 68848817,
+    "name": "moment",
+    "author": "lexycat",
+    "creators": ["icedcave, Stormfly, lexycat"],
+    "verifier": "Johnfree",
+    "verification": "https://www.youtube.com/watch?v=HBQhYLRgdvE",
+    "percentToQualify": "50",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "foin",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Epsilonic70",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Xtremepoo",
+            "link": "https://youtu.be/llmrIsz9fqM?si=fj_wjRCRkOsXos66",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Noxical",
+            "link": "https://youtu.be/pEOvhfu6haQ?si=c2KhrdXw3CEA3wQK",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "selasi",
+            "link": "hhttps://www.youtube.com/watch?v=yMX9TfOFOxw",
+            "percent": 100,
+            "hz": 60
+        },
+        {
+            "user": "Seadawg",
+            "link": "https://www.youtube.com/watch?v=o5ZOqTvB-3c",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "stacer",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 87,
+            "hz": 240
+        }
+    ]
+}

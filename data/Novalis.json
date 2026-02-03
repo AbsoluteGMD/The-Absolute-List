@@ -1,0 +1,18 @@
+{
+    "id": 33748382,
+    "name": "Novalis",
+    "author": "Gryllex",
+    "creators": ["Gryllex"],
+    "verifier": "Gryllex",
+    "verification": "https://youtu.be/ecuAlcs3dIw",
+    "percentToQualify": "50",
+    "password": "Free to Copy",
+    "records": [
+        {
+            "user": "foin",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

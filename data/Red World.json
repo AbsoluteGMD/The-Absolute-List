@@ -1,0 +1,24 @@
+{
+    "id": 2374518,
+    "name": "Red World",
+    "author": "saRy",
+    "creators": ["NePtunE, saRy"],
+    "verifier": "SirGuillester",
+    "verification": "https://youtu.be/hL24xcJPnyY",
+    "percentToQualify": "50",
+    "password": "No Copy",
+    "records": [
+        {
+            "user": "Epsilonic70",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "Xtremepoo",
+            "link": "https://youtu.be/BW752PD3dGQ?si=TJ8YgDeFSpuaGL8E",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

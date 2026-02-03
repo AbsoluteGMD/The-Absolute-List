@@ -1,0 +1,24 @@
+{
+    "id": 63471387,
+    "name": "Karma",
+    "author": "ARtu",
+    "creators": ["ARtu, Marwec"],
+    "verifier": "ARtu",
+    "verification": "https://youtu.be/_33VOfBOBBY",
+    "percentToQualify": "50",
+    "password": "Free to Copy",
+    "records": [
+        {
+            "user": "Epsilonic70",
+            "link": "https://www.youtube.com/watch?v=5iY79PtO0zE&t=216s",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "Xtremepoo",
+            "link": "https://youtu.be/AFONFj22SQU?si=4cvtOF35fDgjS1cH",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

@@ -1,0 +1,37 @@
+{
+    "id": 21280210,
+    "name": "The Flawless",
+    "author": "iIiRyaniIi",
+    "creators": ["codly","crispy", "creepz","xevenfurious","raptorz" ,"atheoz","reverier","iIiRyaniIi","megaspeed"],
+    "verifier": "TrusTa",
+    "verification": "https://youtu.be/RHOCE37dP2A",
+    "percentToQualify": "50",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "Epsilonic70",
+            "link": "https://youtu.be/RHOCE37dP2A",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "fBloop",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 100,
+            "hz": 240
+            
+        },
+        {
+            "user": "Seadawg",
+            "link": "https://www.youtube.com/watch?v=wqjv-wLJAf4",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "joseylikesm",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 69,
+            "hz": 240
+        }
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "id": 56782662,
+    "name": "Macabre",
+    "author": "ZephiroX",
+    "creators": ["Requiem", "Zephirox"],
+    "verifier": "MrSpaghetti",
+    "verification": "https://youtu.be/b2kGqEY8E1Q",
+    "percentToQualify": "50",
+    "password": "Free to Copy",
+    "records": [
+        {
+            "user": "Epsilonic70",
+            "link": "https://youtu.be/t7QAyQIkQhY",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "Xtremepoo",
+            "link": "https://youtu.be/CV2jXgFrAUk?si=ffBIkh5JGp15wRhE",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

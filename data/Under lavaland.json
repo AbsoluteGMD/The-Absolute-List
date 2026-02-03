@@ -1,0 +1,24 @@
+{
+    "id": 44169362,
+    "name": "Under lavaland",
+    "author": "Inergy",
+    "creators": ["Zelf, DaCe, MoeMachine, GranPolli, Nikce, MistFix, Inergy, IZhar, Sandal, DavJT"],
+    "verifier": "Dorami",
+    "verification": "https://youtu.be/jHnz395AMao",
+    "percentToQualify": "50",
+    "password": "password",
+    "records": [
+        {
+            "user": "Xtremepoo",
+            "link": "https://youtu.be/ywygUwvDCGw?si=HiItbEFA2LZtdTA1",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Seadawg",
+            "link": "https://www.youtube.com/watch?v=MD_W75M4u5U",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

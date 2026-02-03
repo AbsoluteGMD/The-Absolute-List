@@ -1,0 +1,30 @@
+{
+    "id": 80966089,
+    "name": "CITRA",
+    "author": "Varse",
+    "creators": ["Varse"],
+    "verifier": "Varse",
+    "verification": "https://youtu.be/O_kYXvwqrWo",
+    "percentToQualify": "50",
+    "password": "password",
+    "records": [
+        {
+            "user": "Seadawg",
+            "link": "https://www.youtube.com/watch?v=_0Mw7OQgPQs",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "foin",
+            "link": "https://www.youtube.com/watch?v=oIl8AFujBbw",
+            "percent": 100,
+            "hz": 480
+        },
+        {
+            "user": "dofar",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 51,
+            "hz": 240
+        }
+    ]
+}

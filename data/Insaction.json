@@ -1,0 +1,48 @@
+{
+    "id": 57084298,
+    "name": "Insaction",
+    "author": "Byboy11",
+    "creators": ["Dro3","DangerKat","Azos11","DanielDLC","Blasting Ant","icotchy","Mapex","Stamina","NVATIUM","xanN","Slip Ghost","Gathitho","Zyplex","Byboy11","ItzStrill","TheBoringBoy","Axdrel","IPersuit","Aqours","Chuchito Domin","ZadoxxZ","Diplow","Abdula","M3llo","Zafkiel","llJoanll","Laser10","Trudee Fabian","JaxtilanX","Lucalry","Enboy","Chi"],
+    "verifier": "Bibox",
+    "verification": "https://youtu.be/vfvadYEj_k0",
+    "percentToQualify": "50",
+    "password": "282019",
+    "records": [
+        {
+            "user": "Xtremepoo",
+            "link": "https://youtu.be/shXYlarod-0?si=tUDjXg3AXAoPokE_",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Epsilonic70",
+            "link": "https://youtu.be/v1qMs4XvoYM?si=NEP7ONs-8cS8yHKn",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "selasi",
+            "link": "https://youtu.be/IdgHETUjCII?si=bqHB1uspWeaLPfV3",
+            "percent": 100,
+            "hz": 60
+        },
+        {
+            "user": "foin",
+            "link": "https://www.youtube.com/watch?v=c-4DHApcW2o",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "Zapi4",
+            "link": "https://www.youtube.com/watch?v=fQQtUfnpAS0",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "stacer",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 85,
+            "hz": 360
+        }
+    ]
+}

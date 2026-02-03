@@ -1,0 +1,30 @@
+{
+    "id": 75518661,
+    "name": "Make It Drop",
+    "author": "ryamu",
+    "creators": ["linus02","Helpegasus","Crouley","Itami","curxe","CuaeR","Maitnary","gulesheltenqler","HadoX","ryamu","Zuku","SirZaiss","Sauzzeth","Loqie","voltex","Markus"],
+    "verifier": "Dorami",
+    "verification": "https://youtu.be/jQM6BuHQo0k",
+    "percentToQualify": "50",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "Epsilonic70",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "Zapi4",
+            "link": "https://www.youtube.com/watch?v=lIdZplB4_8U",
+            "percent": 100,
+            "hz": 144
+        },
+        {
+            "user": "foin",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

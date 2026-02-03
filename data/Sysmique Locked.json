@@ -1,0 +1,24 @@
+{
+    "id": 23579781,
+    "name": "Sysmique Locked",
+    "author": "jakerz95",
+    "creators": ["jakerz95"],
+    "verifier": "Rlol",
+    "verification": "https://youtu.be/xVg4Nxdw9Ho",
+    "percentToQualify": "50",
+    "password": "password",
+    "records": [
+        {
+            "user": "selasi",
+            "link": "https://youtu.be/fC3R3v1xvHc",
+            "percent": 100,
+            "hz": 60
+        },
+        {
+            "user": "Manipulan",
+            "link": "https://www.youtube.com/watch?v=5iY79PtO0zE&lc=Ugy0wZGUd_j--iRHZrZ4AaABAg",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

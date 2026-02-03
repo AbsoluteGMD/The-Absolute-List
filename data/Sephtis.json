@@ -1,0 +1,30 @@
+{
+    "id": 75857309,
+    "name": "Sephtis",
+    "author": "deThe",
+    "creators": ["Cantis","Khelado","MazZedy","Zetalock","Lenzelium","deThe","Gmoney03","lGenoxide","DiamondSkull" ,"Lexoop" ,"Frozn","7tash","Inex","AVRG","Miki","Zyunic","Athralym10"],
+    "verifier": "Bibox",
+    "verification": "https://youtu.be/JnMk4CLkyhw",
+    "percentToQualify": "50",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "foin",
+            "link": "https://www.youtube.com/watch?v=UxDcmMCTKCg",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "Epsilonic70",
+            "link": "https://youtu.be/RLUpd0Yox9o",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "Xtremepoo",
+            "link": "https://youtu.be/caeQ-8sWpsc?si=24T_VP4EWWpEqLx5",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

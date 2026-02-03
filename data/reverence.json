@@ -1,0 +1,30 @@
+{
+    "id": 63433024,
+    "name": "reverence",
+    "author": "Woom",
+    "creators": ["BlasterRobotz, Enzore, Woom, Cybertron, victorinoxX, Hyperblastz, Toastedlord, Naimnaro, Eots, ViralDL, Expy, BySelling, Lipz, MrClyde, Elegy"],
+    "verifier": "swiborg",
+    "verification": "https://www.youtube.com/watch?v=eCKcTUulyRU",
+    "percentToQualify": "50",
+    "password": "888888",
+    "records": [
+        {
+            "user": "Epsilonic70",
+            "link": "https://www.youtube.com/watch?v=014ZqWC7jFE",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "Zapi4",
+            "link": "https://www.youtube.com/watch?v=iB0xZHKAugw",
+            "percent": 100,
+            "hz": 144
+        },
+        {
+            "user": "Xtremepoo",
+            "link": "https://youtu.be/5dWwknUJmqQ?si=15yhjxfBy6dbpGPr",
+            "percent": 100,
+            "hz": 60
+        }
+    ]
+}

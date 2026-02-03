@@ -1,0 +1,30 @@
+{
+    "id": 83357887,
+    "name": "U235",
+    "author": "oleki",
+    "creators": ["oleki"],
+    "verifier": "harrisongamez",
+    "verification": "https://youtu.be/-9v9wVGXf1E",
+    "percentToQualify": "50",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "Noxical",
+            "link": "https://youtu.be/VkL0uOgMPV0",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "Epsilonic70",
+            "link": "https://www.youtube.com/watch?v=q1bX7jkZHlM&t=2s",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "Xtremepoo",
+            "link": "https://youtu.be/jXBnwwpaG2s?si=-MF_D64WgxXQNMX1",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

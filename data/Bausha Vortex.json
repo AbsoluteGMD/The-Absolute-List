@@ -1,0 +1,24 @@
+{
+    "id": 30380566,
+    "name": "Bausha Vortex",
+    "author": "Pennutoh",
+    "creators": ["Pennutoh"],
+    "verifier": "JakeSJ",
+    "verification": "https://youtu.be/J4Jwp3-ub3I",
+    "percentToQualify": "50",
+    "password": "Free to Copy",
+    "records": [
+        {
+            "user": "fBloop",
+            "link": "https://www.youtube.com/watch?v=pEyA8vGr1DY",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Seadawg",
+            "link": "https://www.youtube.com/watch?v=REY0xAKu81I",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

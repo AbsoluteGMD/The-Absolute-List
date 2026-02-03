@@ -1,0 +1,37 @@
+{
+    "id": 58507437,
+    "name": "SPEEDRUN",
+    "author": "Kaito",
+    "creators": ["Kaito"],
+    "verifier": "Cinci",
+    "verification": "https://youtu.be/d_sKFaTLpHA?si=GZRTzZnOJBmA9G7X",
+    "percentToQualify": "50",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "foin",
+            "link": "https://www.youtube.com/watch?v=09ESi2wu2h4",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Epsilonic70",
+            "link": "https://www.youtube.com/watch?v=jRC0zRAPU8E",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "selasi",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 90,
+            "hz": 60
+        },
+        
+        {
+            "user": "Noxical",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 74,
+            "hz": 360
+        }
+    ]
+}

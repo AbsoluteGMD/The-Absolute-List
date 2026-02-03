@@ -1,0 +1,30 @@
+{
+    "id": 68731559,
+    "name": "Untitled",
+    "author": "iiLuna",
+    "creators": ["Convie", "KrazyGFX", "Zetalock", "zYuko", "Zuku", "iiLuna"],
+    "verifier": "s3batr0nic",
+    "verification": "https://youtu.be/arG9DaacSLw",
+    "percentToQualify": "50",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "Epsilonic70",
+            "link": "https://youtu.be/pMOTwnmPbbY",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Xtremepoo",
+            "link": "https://youtu.be/7eatQNupsLI?si=MLvPhTLI_RedF7uP",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Shy",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 72,
+            "hz": 240
+        }
+    ]
+}

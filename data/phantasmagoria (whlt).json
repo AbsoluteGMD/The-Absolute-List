@@ -1,0 +1,18 @@
+{
+    "id": 76670086,
+    "name": "phantasmagoria (whlt)",
+    "author": "whlt",
+    "creators": ["whlt"],
+    "verifier": "whlt",
+    "verification": "https://youtu.be/NO4kwO_e7mg",
+    "percentToQualify": "50",
+    "password": "Free to Copy",
+    "records": [
+        {
+            "user": "Epsilonic70",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 100,
+            "hz": 360
+        }
+    ]
+}

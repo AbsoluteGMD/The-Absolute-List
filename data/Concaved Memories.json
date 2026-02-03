@@ -1,0 +1,30 @@
+{
+    "id": 57559425,
+    "name": "Concaved Memories",
+    "author": "CairoX",
+    "creators": ["Helpegasus", "iNubble", "CairoX", "DonutTV"],
+    "verifier": "rWooshi",
+    "verification": "https://youtu.be/dHn4CbB0xTI",
+    "percentToQualify": "50",
+    "password": "341269",
+    "records": [
+        {
+            "user": "Epsilonic70",
+            "link": "https://youtu.be/zw-P6zqHaJk?si=IfD_J0Ugwd8NtSqP",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "fBloop",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "Seadawg",
+            "link": "https://www.youtube.com/watch?v=X4_hmd5k3t8",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

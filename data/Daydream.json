@@ -1,0 +1,24 @@
+{
+    "id": 65633532,
+    "name": "Daydream",
+    "author": "Yendis",
+    "creators": ["Yendis"],
+    "verifier": "Yendis",
+    "verification": "https://youtu.be/5HXK3TFG1H4",
+    "percentToQualify": "50",
+    "password": "696969",
+    "records": [
+        {
+            "user": "Zapi4",
+            "link": "https://youtu.be/ldNyVnQnbZE?si=zvbfbX-EdV7duAfK",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Xtremepoo",
+            "link": "https://youtu.be/7kggYtb9ewI?si=gW9CYavsTfYMN68D",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

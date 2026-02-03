@@ -1,0 +1,36 @@
+{
+    "id": 33387622,
+    "name": "SubSonic",
+    "author": "ViPriN",
+    "creators": ["Jeyzor", "Rustam", "xcy7", "TheDevon", "Evasium", "Dudex", "Sumsar", "Panman", "Terron", "ViPriN", "GgB0y"],
+    "verifier": "combi",
+    "verification": "https://youtu.be/F-AfSPnjIcM",
+    "percentToQualify": "50",
+    "password": "Free to Copy",
+    "records": [
+        {
+            "user": "Shy",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Epsilonic70",
+            "link": "https://www.youtube.com/watch?v=L3aLD32rKHc&t=7s",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "foin",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 100,
+            "hz": 60
+        },
+        {
+            "user": "Seadawg",
+            "link": "https://www.youtube.com/watch?v=JAix8mqWHWE",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

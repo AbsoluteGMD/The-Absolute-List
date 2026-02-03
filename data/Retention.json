@@ -1,0 +1,36 @@
+{
+    "id": 18697406,
+    "name": "Retention",
+    "author": "WOOGI1411",
+    "creators": ["WOOGI1411"],
+    "verifier": "WOOGI1411",
+    "verification": "https://youtu.be/3VUfd7jRt5U",
+    "percentToQualify": "50",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "Epsilonic70",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "selasi",
+            "link": "https://youtu.be/qMew5zDlU7E",
+            "percent": 100,
+            "hz": 60
+        },
+        {
+            "user": "Seadawg",
+            "link": "https://www.youtube.com/watch?v=3hukY2WagEM",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "dubo",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 90,
+            "hz": 240
+        }
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "id": 50333567,
+    "name": "Catalyze",
+    "author": "ZephiroX",
+    "creators": ["ZephiroX"],
+    "verifier": "MrSpaghetti",
+    "verification": "https://youtu.be/hF-TVX8wakc",
+    "percentToQualify": "50",
+    "password": "Free to Copy",
+    "records": [
+        {
+            "user": "Epsilonic70",
+            "link": "https://www.youtube.com/watch?v=C9em43q2ZCA",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "Seadawg",
+            "link": "https://www.youtube.com/watch?v=eFT_Yo70_bQ",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

@@ -1,0 +1,30 @@
+{
+    "id": 57023074,
+    "name": "Castling",
+    "author": "Meroo",
+    "creators": ["Meroo"],
+    "verifier": "-",
+    "verification": "https://youtu.be/0cMfW600dEo",
+    "percentToQualify": "50",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "foin",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Epsilonic70",
+            "link": "https://www.youtube.com/watch?v=aAFYL6aWxyM&t=418s",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "stacer",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

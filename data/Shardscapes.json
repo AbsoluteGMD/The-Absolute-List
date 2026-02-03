@@ -1,0 +1,18 @@
+{
+    "id": 79997992,
+    "name": "Shardscapes",
+    "author": "Kiba",
+    "creators": ["Kiba"],
+    "verifier": "kiseta",
+    "verification": "https://youtu.be/wM-J6fLIs14",
+    "percentToQualify": "50",
+    "password": "Free to Copy",
+    "records": [
+        {
+            "user": "Epsilonic70",
+            "link": "https://youtu.be/lQD4E7INmN0?si=oTut_ekreEPuvQvW",
+            "percent": 100,
+            "hz": 360
+        }
+    ]
+}

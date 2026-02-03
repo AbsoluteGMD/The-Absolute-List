@@ -1,0 +1,24 @@
+{
+    "id": 69108628,
+    "name": "Broken Signal",
+    "author": "Grax",
+    "creators": ["Grax"],
+    "verifier": "Grax",
+    "verification": "https://youtu.be/3xo1b5kMTbE",
+    "percentToQualify": "50",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "Epsilonic70",
+            "link": "https://youtu.be/HD_1NsxTr6Q?si=oy2mYYOmxDL7Xcc7",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "Xtremepoo",
+            "link": "https://youtu.be/saomtlyf99w?si=uXt2Wyu7tS0V4_JG",
+            "percent": 100,
+            "hz": 360
+        }
+    ]
+}

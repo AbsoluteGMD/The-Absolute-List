@@ -1,0 +1,30 @@
+{
+    "id": 26681070,
+    "name": "Sonic Wave",
+    "author": "Sunix",
+    "creators": ["Cyclic"],
+    "verifier": "Sunix",
+    "verification": "https://youtu.be/GpXTwPgweAk",
+    "percentToQualify": "50",
+    "password": "112516",
+    "records": [
+        {
+            "user": "Epsilonic70",
+            "link": "https://www.youtube.com/watch?v=Yt1lu12zlWw&t=50s",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "Zapi4",
+            "link": "https://www.youtube.com/watch?v=-xH0PT0LArI",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Seadawg",
+            "link": "https://www.youtube.com/watch?v=nAvSlCKMt6g",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

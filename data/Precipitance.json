@@ -1,0 +1,30 @@
+{
+    "id": 60197839,
+    "name": "Precipitance",
+    "author": "Extravagon",
+    "creators": ["Extravagon"],
+    "verifier": "Extravagon",
+    "verification": "https://youtu.be/_W9xA5lqmLs",
+    "percentToQualify": "50",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "dubo",
+            "link": "https://youtu.be/D24Blvbpc-I?si=RbECEHz409VZqoUY",
+            "percent": 100,
+            "hz": 288
+        },
+        {
+            "user": "Xtremepoo",
+            "link": "https://youtu.be/gNL9U-4RlAk?si=vD85-eYv5OmwLKMl",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Seadawg",
+            "link": "https://www.youtube.com/watch?v=OIgz0swmfZQ",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

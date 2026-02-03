@@ -1,0 +1,30 @@
+{
+    "id": 56089612,
+    "name": "Zettabyte",
+    "author": "Jenkins",
+    "creators": ["Jenkins"],
+    "verifier": "Jenkins",
+    "verification": "https://youtu.be/Dbl99ctIc_E",
+    "percentToQualify": "50",
+    "password": "Free to Copy",
+    "records": [
+        {
+            "user": "Noxical",
+            "link": "https://youtu.be/R2GNHDgQ3Ao?si=H5a6Dh7OeNy4g1gt",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "Epsilonic70",
+            "link": "https://youtu.be/mQwCrtLmH5o?si=z8DEJ6DgPRi0v6_5",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "Xtremepoo",
+            "link": "https://youtu.be/r4U13CJRrTo?si=t2SE5fXlSBaeHFzO",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

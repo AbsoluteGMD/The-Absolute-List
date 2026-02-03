@@ -1,0 +1,18 @@
+{
+    "id": 45239692,
+    "name": "The Lost Existence",
+    "author": "JonathanGD",
+    "creators": ["JonathanGD"],
+    "verifier": "Luqualizer",
+    "verification": "https://youtu.be/XztPxRuKPi4",
+    "percentToQualify": "50",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "Epsilonic70",
+            "link": "https://youtu.be/4jdR5QkHIkM",
+            "percent": 100,
+            "hz": 360
+        }
+    ]
+}

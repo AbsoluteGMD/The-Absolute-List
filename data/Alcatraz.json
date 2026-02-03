@@ -1,0 +1,42 @@
+{
+    "id": 57208977,
+    "name": "Alcatraz",
+    "author": "Asuith",
+    "creators": ["Anime Animator","Asuith","Wojnet","Yozyo","janekh","Renedi","Texic","ViralDL" ,"ZWK","Supris"],
+    "verifier": "blazer2",
+    "verification": "https://youtu.be/JL5Yx3u9eMw",
+    "percentToQualify": "50",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "Zapi4",
+            "link": "https://www.youtube.com/watch?v=NghY0JD6aX4",
+            "percent": 100,
+            "hz": 999
+        },
+        {
+            "user": "foin",
+            "link": "https://www.youtube.com/watch?v=-FufwXRt7OU",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "Epsilonic70",
+            "link": "https://youtu.be/tIuta91YWsc",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "fBloop",
+            "link": "https://www.youtube.com/watch?v=G8Unv0GY47I",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "selasi",
+            "link": "https://youtu.be/HCbgZqYJ0eM?si=cN84XqL-icZjvXmB",
+            "percent": 100,
+            "hz": 60
+        }
+    ]
+}

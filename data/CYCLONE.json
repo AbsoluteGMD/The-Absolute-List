@@ -1,0 +1,36 @@
+{
+    "id": 54917442,
+    "name": "CYCLONE",
+    "author": "BIANOX",
+    "creators": ["Helpegasus", "Arceus4", "Jenkins", "Zipixbox", "Sxap", "Enlex", "BIANOX", "kDarko", "ZeroSR", "voltex", "Sequex"],
+    "verifier": "Zeroya",
+    "verification": "https://youtu.be/LyMplFv8txY",
+    "percentToQualify": "50",
+    "password": "142536",
+    "records": [
+        {
+            "user": "Noxical",
+            "link": "https://youtu.be/vLyFqtteVZw?si=zW_phOm_gNXUh5aU",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "Zapi4",
+            "link": "https://www.youtube.com/watch?v=jbL3VXyQBkE",
+            "percent": 100,
+            "hz": 144
+        },
+        {
+            "user": "Epsilonic70",
+            "link": "https://youtu.be/eN6KYhK4fRg?si=LfFUxKKw8ixWh2FM",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Xtremepoo",
+            "link": "https://youtu.be/EZhTT9sI9t4?si=DGMUWvtWZ46UuzSE",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

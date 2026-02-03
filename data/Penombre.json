@@ -1,0 +1,36 @@
+{
+    "id": 48454650,
+    "name": "Penombre",
+    "author": "ZephiroX",
+    "creators": ["ZephiroX"],
+    "verifier": "MrSpaghetti",
+    "verification": "https://youtu.be/9PXrwNR7R0g",
+    "percentToQualify": "50",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "Epsilonic70",
+            "link": "https://youtu.be/gVbBqa8DFYY?si=KwW6ONQUAOkpQ8SJ",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "Xtremepoo",
+            "link": "https://youtu.be/V2VrhVKezkU?si=Q1wFIbomK7_hk-fx",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Seadawg",
+            "link": "https://www.youtube.com/watch?v=MYE0xAvNO8E",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Noxical",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 59,
+            "hz": 360
+        }
+    ]
+}

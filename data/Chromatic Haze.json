@@ -1,0 +1,24 @@
+{
+    "id": 62869408,
+    "name": "Chromatic Haze",
+    "author": "[redacted]",
+    "creators": ["Gizbro", "[redacted]"],
+    "verifier": "Gizbro",
+    "verification": "https://youtu.be/J-qEOHy-IIA",
+    "percentToQualify": "50",
+    "password": "Free to Copy",
+    "records": [
+        {
+            "user": "Epsilonic70",
+            "link": "https://www.youtube.com/watch?v=7VP5cPEkkME",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "dofar",
+            "link": "https://www.youtube.com/watch?v=BZtC5mK9GWE",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

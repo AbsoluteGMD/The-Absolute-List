@@ -1,0 +1,24 @@
+{
+    "id": 93726172,
+    "name": "Shimmering Chamber",
+    "author": "Devilmine",
+    "creators": ["Devilmine"],
+    "verifier": "krisking",
+    "verification": "https://youtu.be/onqF8UvzrTw",
+    "percentToQualify": "50",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "Epsilonic70",
+            "link": "https://th.bing.com/th/id/OIP.Z9X51f4mO99PkAl1N5yBhAHaHa?rs=1&pid=ImgDetMain",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "Xtremepoo",
+            "link": "https://youtu.be/cSTP0lHTGpk?si=0YwE0xI_mfNQMbfy",
+            "percent": 100,
+            "hz": 360
+        }
+    ]
+}
